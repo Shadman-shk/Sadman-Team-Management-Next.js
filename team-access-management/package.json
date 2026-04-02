@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "db:generate" : " npx prisma generate",
+    "db:generate": " npx prisma generate",
     "db:push": "npx prisma db push",
     "db:seed": " npxts-node prisma/seed.ts"
   },
@@ -28,6 +28,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.2",
+    "prisma": "^7.6.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
